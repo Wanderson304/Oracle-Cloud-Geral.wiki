@@ -11,6 +11,7 @@
 
 **Outros**
 
+[Getting Started with Oracle Cloud Infrastructure](https://www.youtube.com/watch?v=JBkT44FSf0o&list=PLh-_2FBnEG187w8pB-8GVtCe_VUs74rS2) - Oficial <br>
 [Monitor & Administer Databases from the Cloud](https://www.youtube.com/watch?v=-bqqY_PJTcw) <br>
 [Oracle Cloud Infrastructure Network Firewall Overview](https://www.youtube.com/watch?v=AlwQQQOl5qw) <br>
 [Day One and Beyond: Putting OCI Best Practices into practice](https://www.youtube.com/watch?v=2yfmAyO2d3w) <br>
