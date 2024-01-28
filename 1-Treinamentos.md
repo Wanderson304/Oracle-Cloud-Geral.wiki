@@ -2,6 +2,7 @@
 
 [Doc Oracle Cloud Infrastructure Documentation](https://docs.oracle.com/iaas/Content/home.htm)<br>
 
+[Architecture - Conceitos Básicos](https://www.youtube.com/watch?v=UsYt6OdjOyI&list=PLr_dd1fFz5C68IEfLCY8fXyRC0KPen4Cy) <br>
 [Jornada do Oracle Cloud Infrastructure](https://www.udemy.com/course/jornada-do-oracle-cloud-infrastructure/) <br>
 [Oracle Cloud Overview](https://mylearn.oracle.com/ou/learning-path/oracle-cloud-overview/115954) <br>
 [Criando na Prática um Ambiente Oracle Cloud do ZERO](https://www.youtube.com/watch?v=RolEWz63Xno) <br>
